@@ -1,0 +1,13 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# C# Source Code
+*.cs text diff=csharp
+*.csproj text
+*.sln text
+
+# JSON Configuration
+*.json text
+
+# Documentation
+*.md text

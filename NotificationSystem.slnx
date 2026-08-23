@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NotificationSystem.Business/NotificationSystem.Business.csproj" />
+  <Project Path="NotificationSystem.DataAccess/NotificationSystem.DataAccess.csproj" />
+  <Project Path="NotificationSystem.Entities/NotificationSystem.Entities.csproj" />
+  <Project Path="NotificationSystem.UI.Console/NotificationSystem.UI.Console.csproj" />
+</Solution>
